@@ -2,6 +2,14 @@
 
 Une page avec deux outils : un vérificateur de mot de passe et FizzBuzz.
 
+## Les étapes
+
+1. Clone le dépôt sur ton ordinateur, prends connaissance du projet et crée une branche pour la session de live coding.
+2. Le vérificateur de mot de passe a des erreurs. Lance les tests et corrige le code.
+3. FizzBuzz : seuls les tests ont été codés. Enlève l'alerte et écris l'algorithme à la place.
+
+**Remarque** : pendant l'exercice, pense à voix haute : dis tout ce que tu fais ou veux faire.
+
 ## Installer
 
 Il faut Node.js. Dans le dossier du projet :
