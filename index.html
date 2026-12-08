@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Petits outils</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Petits outils</h1>
+  <p class="intro">Deux outils : vérifier un mot de passe, et jouer à FizzBuzz.</p>
+
+  <section id="password-tool">
+    <div class="rules">
+      <p>Un mot de passe est valide s'il respecte toutes ces règles :</p>
+      <ul>
+        <li>au moins 12 caractères</li>
+        <li>au moins une lettre</li>
+        <li>au moins un chiffre</li>
+        <li>au moins un caractère spécial, ni lettre ni chiffre</li>
+        <li>aucun espace</li>
+      </ul>
+    </div>
+    <h2>Vérifier un mot de passe</h2>
+    <input id="password-input" type="text" placeholder="Mot de passe">
+    <button id="password-button">Vérifier le mot de passe</button>
+    <div id="password-result" class="result"></div>
+  </section>
+
+  <section id="fizzbuzz-tool">
+    <div class="rules">
+      <p>Renvoyer «&nbsp;Fizz&nbsp;» si n est divisible par 3, «&nbsp;Buzz&nbsp;» par 5, «&nbsp;FizzBuzz&nbsp;» par 15, sinon le nombre lui-même.</p>
+    </div>
+    <h2>FizzBuzz</h2>
+    <input id="fizzbuzz-input" type="number" placeholder="Un nombre">
+    <button id="fizzbuzz-button">FizzBuzz</button>
+    <div id="fizzbuzz-result" class="result"></div>
+  </section>
+
+  <script src="password.js"></script>
+  <script src="fizzbuzz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

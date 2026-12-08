@@ -1,0 +1,14 @@
+{
+  "name": "entretien-positionnement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vérificateur de mot de passe et FizzBuzz",
+  "scripts": {
+    "test": "jest",
+    "test:password": "jest password.test.js",
+    "test:fizzbuzz": "jest fizzbuzz.test.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
