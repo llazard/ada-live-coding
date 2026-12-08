@@ -35,3 +35,4 @@ npm install
 | `password.test.js` | ses tests |
 | `fizzbuzz.js` | FizzBuzz : `fizzBuzz` |
 | `fizzbuzz.test.js` | ses tests |
+| `sql/02-init-team.sql` | la base SQL : les clubs (`team`) et leurs joueurs (`player`), à charger dans un éditeur SQLite |
